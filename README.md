@@ -6,7 +6,7 @@ Name - Wisam
 Description:
 
 This game is inspired by the classic Hangman game, where players need to guess a hidden word. The goal is to complete the word before running out of attempts.​
-Players can choose different categories such as names, animals, and countries, which makes the game more interesting and varied.​ 
+Players can choose different categories such as names, animals, and countries, which makes the game more interesting and varied.​
 During the game, players guess letters one by one. If the guess is correct, the letter will appear in the correct position. 
 However, if the guess is wrong, the player loses a life, and the hangman figure gradually appears.​ 
 We also added a timer to make the game more challenging and engaging. Players need to think quickly before time runs out. 
